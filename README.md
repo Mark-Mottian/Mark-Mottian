@@ -37,4 +37,5 @@ I am a former medical doctor transitioning into software development, with exper
 ## Contact
 
 Email: mark.mottian@gmail.com  
-Portfolio: Available soon
+Portfolio: https://mark-mottian-portfolio.onrender.com/
+LinkedIn: https://www.linkedin.com/in/mark-mottian/
